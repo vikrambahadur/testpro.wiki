@@ -1,0 +1,1 @@
+Python to numpy best tutorial - http://www.labri.fr/perso/nrougier/from-python-to-numpy/
